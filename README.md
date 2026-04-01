@@ -102,24 +102,21 @@ Ativar autenticação em dois fatores
 Evitar links suspeitos
 Manter sistemas atualizados
 Realizar backups
+
 📘 Glossário
 Firewall: controle de tráfego de rede
 VPN: conexão segura e criptografada
 Criptografia: proteção de dados
 Phishing: golpe para roubo de informações
 Malware: software malicioso
-🔁 Prompts Reutilizáveis
-"Explique [tema] de forma simples com exemplos"
-"Resuma [assunto] em tópicos claros"
-"Crie um checklist sobre [tema]"
-"Explique como um especialista e depois simplifique"
+
 🚀 Conclusão
 
 Este projeto demonstra como a Inteligência Artificial pode ser utilizada como uma ferramenta poderosa para aprendizado ativo, permitindo maior eficiência na absorção e organização do conhecimento em cibersegurança.
 
 🔗 Link do Projeto
 
-👉 (adicione aqui o link do seu repositório)
+👉 (git@github.com:LucasSampaioo/cybersecurity-notebookLM.git)
 
 👨‍💻 Autor
 
